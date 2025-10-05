@@ -1,0 +1,28 @@
+// 1. la operacion misteriosa
+// Se tiene la expresion matematica siguiente:
+// (20+10)/5+3*2-4*(20+10)/5+3*2-4
+// Tu reto es implementarla en JavaScript y analizar paso a paso
+// en que orden se 
+// ejecutan las operaciones hasta llegar al resultado final.
+
+alert("calcule la operacion misteriosa");
+"calcule la operacion misteriosa");
+
+// declarando las variables
+let operacion;
+
+// asigno valor a operacion con la siguienteoperacion
+operacion= (20+10)/5+3*2-4*(20+10)/5+3*2-4;
+
+alert(`el resultado es: ${operacion}`);
+
+//(20+10)/5+3*2-4*(20+10
+) /5+3*2-4/
+// se obtiene resultado por medio de la jerarquia de operaciones
+// primero se hacen los parentesis, divisiones y multiplicaciones
+ operacion=(30)/5+6-4*(30)/5+6-4
+ operacion=6 +6 -24 +6 -4
+// luego se suma positivos y negativos:
+operacion=24-52
+// se resuelve la diferencia
+// operacion -28
